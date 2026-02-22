@@ -49,14 +49,3 @@ Phishing attacks are one of the most common cybersecurity threats today. This pr
 
 ##  Use Case
 This tool can be used by SOC analysts and cybersecurity teams to quickly triage suspicious URLs before visiting them.
-```
-
-Save it, then run these in the terminal:
-```
-git add README.md
-```
-```
-git commit -m "Add README"
-```
-```
-git push
